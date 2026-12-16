@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Maps Island</string>
+    <string name="provider_label">Maps Island</string>
+    <string name="provider_description">OpenStreetMap routes and Google Maps navigation in Essentials Island</string>
+    <string name="navigation_listener_label">Google Maps navigation sharing</string>
+</resources>
